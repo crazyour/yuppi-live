@@ -13,3 +13,4 @@
 @media(max-width:1100px){.nav{gap:12px}.nav>a{font-size:12px}.logo-text{font-size:23px}.header-cta{font-size:11px;padding:9px 11px}.hero h1{font-size:36px}}
 @media(max-width:760px){.logo-text{font-size:22px}.hero h1{font-size:clamp(25px,6vw,35px)}.hero-plan .plan-word{font-size:20px}.plan-card .support-word{font-size:38px}.mobile-fixed-cta{display:flex}}
 @media(max-width:760px){.hero-plan.blue>span{font-size:9px;white-space:nowrap;padding:2px 8px}.hero-plan .plan-word{font-size:17px;line-height:1.08;margin-top:6px}}
+@media(max-width:760px){.nav{margin:0;right:0;left:0}}
